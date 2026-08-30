@@ -1,0 +1,86 @@
+---
+layout: default
+title: Home
+description: Polygonale builds well-designed, local-first apps across several fields.
+---
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="hero-eyebrow">Polygonale Inc. · Montréal</p>
+      <h1>Local-first apps, thoughtfully made.</h1>
+      <p class="hero-lead">
+        We build well-designed software for everyday life — tools we wanted but could not find,
+        made available for everyone.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-accent" href="#companies">Our companies</a>
+        <a class="btn btn-ghost" href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="hero-panel" aria-hidden="true">
+      <div class="hero-panel-block hero-panel-block--blue"></div>
+      <div class="hero-panel-block hero-panel-block--pink"></div>
+      <div class="hero-panel-block hero-panel-block--black"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--light">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label">About</p>
+      <h2>Software built for real use.</h2>
+    </div>
+    <p class="about-copy">
+      Polygonale Inc. is a Quebec-based company that publishes local-first mobile apps across
+      several fields. We focus on clean design, privacy, and software that works reliably
+      whether you are online or off.
+    </p>
+  </div>
+</section>
+
+<section class="section section--dark" id="companies">
+  <div class="container">
+    <div class="section-header section-header--light">
+      <p class="section-label section-label--accent">Portfolio</p>
+      <h2>Our companies</h2>
+      <p>Brands and products under the Polygonale umbrella.</p>
+    </div>
+
+    <div class="company-grid">
+      <article class="company-card is-featured">
+        <div class="company-card-accent"></div>
+        <div class="company-card-head">
+          <img
+            class="company-icon"
+            src="{{ '/assets/images/evolufit-icon.png' | relative_url }}"
+            alt="EvoluFit app icon"
+            width="56"
+            height="56"
+          >
+          <div>
+            <h3>EvoluFit</h3>
+            <p class="company-tag">Health &amp; fitness</p>
+          </div>
+        </div>
+        <p class="company-description">
+          Track workouts, habits, and nutrition in one place. EvoluFit helps you build
+          consistency and see progress over time.
+        </p>
+        <p class="company-status">Coming soon</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--blue" id="contact">
+  <div class="container contact-layout">
+    {% include contact.html %}
+    <div class="contact-aside" aria-hidden="true">
+      <div class="contact-aside-line"></div>
+      <div class="contact-aside-dot"></div>
+    </div>
+  </div>
+</section>
