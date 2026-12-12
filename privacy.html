@@ -6,23 +6,24 @@ description: Privacy Policy for apps published by Polygonale Inc., including Evo
 
 <article class="legal-page container">
   <h1>Privacy Policy</h1>
-  <p class="legal-meta"><strong>Effective date:</strong> August 30, 2026 · <strong>Last updated:</strong> August 30, 2026</p>
+  <p class="legal-meta"><strong>Effective date:</strong> August 30, 2026 · <strong>Last updated:</strong> December 12, 2026</p>
 
   <h2>Introduction</h2>
   <p>
     Polygonale Inc. ("Polygonale," "we," "our," or "us") publishes local-first mobile
     applications, including EvoluFit (each, an "App"). This Privacy Policy explains our
     approach to your information. Our Apps are designed so that <strong>your data stays on your
-    device</strong>. We do not operate servers that collect or store your personal or health
-    information.
+    device</strong>. We do not store your health or fitness data on our servers. The optional
+    EvoluFit AI feature passes meal photos and descriptions through a server we run to OpenAI, as
+    described below.
   </p>
 
   <h2>Our local-first approach</h2>
   <p>
     EvoluFit and our other Apps store the information you enter — workouts, habits, meals,
     measurements, photos, and preferences — <strong>locally on your device only</strong>.
-    Polygonale does not receive, access, or store this data on our servers. There is no
-    Polygonale account, no cloud sync to Polygonale, and no analytics pipeline that sends your
+    Polygonale does not receive, access, or store this data on our servers, except for the
+    EvoluFit AI requests you choose to make, described below. There is no Polygonale account, no cloud sync to Polygonale, and no analytics pipeline that sends your
     app activity to us.
   </p>
 
@@ -33,7 +34,9 @@ description: Privacy Policy for apps published by Polygonale Inc., including Evo
     <li><strong>Health and fitness data:</strong> Weight, measurements, workouts, habits, and related logs</li>
     <li><strong>Meals and nutrition:</strong> Food entries, favorites, and nutrition estimates you save</li>
     <li><strong>Photos:</strong> Progress photos and meal photos you choose to capture</li>
-    <li><strong>API keys:</strong> If you optionally add your own AI provider key, it is stored in your device's secure storage</li>
+    <li><strong>Location and routes:</strong> GPS positions recorded during an outdoor Cardio session (run, walk, cycling, hiking), and the route saved with the session</li>
+    <li><strong>Backups:</strong> Backup files you create are saved where you choose (for example your device storage or a cloud drive you pick). Polygonale doesn't receive them.</li>
+    <li><strong>API keys:</strong> If an older version of the App let you add your own AI provider key, it is stored in your device's secure storage. Current versions remove it.</li>
   </ul>
   <p>
     You control this data. You can review, edit, export, or delete it through the App. Uninstalling
@@ -51,11 +54,20 @@ description: Privacy Policy for apps published by Polygonale Inc., including Evo
   </ul>
   <p>We do not sell your personal information.</p>
 
+  <h2>Location (Cardio)</h2>
+  <p>
+    If you start an outdoor Cardio session, the App uses your device's precise location to measure
+    distance, pace and your route. With your permission, it keeps recording while the App is in the
+    background until you pause or finish the session; Android shows a notification while it does.
+    Location is used only during a session you start, is stored only on your device with that
+    session, and is not sent to Polygonale. Indoor activities don't use location.
+  </p>
+
   <h2>Optional features that use the network</h2>
   <p>
     Core App features work offline with data on your device. Some <strong>optional</strong> features
-    you choose to use may connect to third-party services. Polygonale still does not receive or
-    store your app data from these interactions.
+    you choose to use may connect to third-party services. Except for EvoluFit AI, described
+    below, Polygonale does not receive or store your app data from these interactions.
   </p>
 
   <h3>Barcode scanning</h3>
@@ -64,6 +76,14 @@ description: Privacy Policy for apps published by Polygonale Inc., including Evo
     <a href="https://world.openfoodfacts.org/" rel="noopener noreferrer">Open Food Facts</a> to
     look up public product information. Only the barcode is sent — not your meal history or other
     personal data.
+  </p>
+
+  <h3>Maps</h3>
+  <p>
+    To show your route on a map, the App loads map images from OpenStreetMap
+    (tile.openstreetmap.org). OpenStreetMap receives your IP address and the map area being
+    displayed, as with any website. Your route and session data are not sent. See the
+    <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="noopener noreferrer">OpenStreetMap Foundation's privacy policy</a>.
   </p>
 
   <h3>Subscriptions</h3>
@@ -77,11 +97,27 @@ description: Privacy Policy for apps published by Polygonale Inc., including Evo
 
   <h3>AI meal analysis (optional)</h3>
   <p>
-    If you choose to use AI-assisted meal logging, the meal photo and/or description you submit
-    for that single analysis may be sent to an AI provider to generate an estimate. This happens
-    only when you explicitly request it. Meal data you save in the App remains on your device.
-    If you use your own API key, requests go from your device directly to that provider under
-    your account.
+    EvoluFit AI (Pro, optional): when you ask it to analyze a meal, the photo and/or description you
+    submit is sent over an encrypted connection to a server we run on Cloudflare, which passes it to
+    OpenAI to produce the estimate. Our server does not save your photo or description. To check
+    your subscription and limits, it uses your IP address briefly (to limit requests per minute) and
+    keeps a scrambled (hashed) form of your subscription ID with your Pro status for up to 7 days,
+    and a daily usage count for up to 2 days. OpenAI processes the data on our behalf under its API
+    terms. Meal data you save in the App remains on your device. Technical error messages may be
+    logged briefly to keep the service running.
+  </p>
+  <p>
+    If you dictate a meal on a Pebble watch, your voice is transcribed by the watch's own dictation
+    service (provided by the Pebble app, not Polygonale), and the resulting text is sent to EvoluFit
+    AI as above.
+  </p>
+
+  <h2>Pebble watch and music</h2>
+  <p>
+    If you connect a Pebble watch, the App exchanges your workout, habit, meal and cardio
+    information with the watch through the Pebble app over Bluetooth, on your devices. If you allow
+    notification access, the App reads the title, artist and cover of the song that is playing to
+    show it and control playback on the watch. This information stays on your devices.
   </p>
 
   <h2>Data security</h2>
