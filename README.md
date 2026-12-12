@@ -4,9 +4,19 @@ Corporate site for [Polygonale Inc.](https://polygonale.com), published with Git
 
 ## Pages
 
-- **Home** — company overview and product cards
-- **Privacy Policy** — required for app store submissions
-- **Terms of Service** — standard app terms
+- **Home** (`index.html`) — company overview, the EvoluFit section and contact
+- **Privacy Policy** (`privacy.html`, served at `/privacy/`) — required for app store submissions
+- **Terms of Service** (`terms.html`, served at `/terms/`) — standard app terms
+- **Page not found** (`404.html`)
+
+The app and the store listings link to `/privacy/` and `/terms/`: never rename or move them.
+
+## Structure
+
+- `_layouts/default.html` — page shell; `_layouts/legal.html` — privacy and terms (adds the "On this page" list, leaves the text untouched)
+- `_includes/` — head, header, footer, contact
+- `assets/css/main.css` — one stylesheet, system fonts only, light and dark (follows the device)
+- `assets/js/email.js` — builds the contact address on click
 
 ## Local preview
 
@@ -63,4 +73,4 @@ The site does not expose `contact@polygonale.com` as plain text. Email links are
 
 ## App store URLs
 
-When EvoluFit launches, add store links to the EvoluFit card in `index.html`.
+When EvoluFit launches, add store links to the EvoluFit section in `index.html`.

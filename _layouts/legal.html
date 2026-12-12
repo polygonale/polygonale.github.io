@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{%- comment -%}
+  Legal pages (privacy, terms). The page text is passed through unchanged; this layout only
+  adds an id to each <h2> and builds the "On this page" list from those headings.
+{%- endcomment -%}
+{%- assign parts = content | split: '<h2>' -%}
+<div class="wrap legal">
+  <nav class="toc" aria-label="On this page">
+    <p>On this page</p>
+    <ol>
+      {%- for part in parts offset: 1 -%}
+      {%- assign heading = part | split: '</h2>' | first %}
+      <li><a href="#{{ heading | strip_html | slugify }}">{{ heading }}</a></li>
+      {%- endfor %}
+    </ol>
+  </nav>
+  <article class="doc">
+    {{ parts | first }}
+    {%- for part in parts offset: 1 -%}
+    {%- assign heading = part | split: '</h2>' | first -%}
+    <h2 id="{{ heading | strip_html | slugify }}">{{ part }}
+    {%- endfor %}
+  </article>
+</div>

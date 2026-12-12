@@ -1,15 +1,15 @@
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <div class="footer-brand">
-      <p class="footer-name">{{ site.company.name }}</p>
-      <p class="footer-address">{{ site.company.address }}</p>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p><strong>{{ site.company.name }}</strong></p>
+      <p>{{ site.company.address }}</p>
     </div>
-    <div class="footer-links">
+    <div>
       <nav aria-label="Footer">
         <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>
         <a href="{{ '/terms/' | relative_url }}">Terms of Service</a>
       </nav>
-      <p class="footer-copy">&copy; {{ 'now' | date: '%Y' }} {{ site.company.name }}</p>
+      <p>&copy; {{ 'now' | date: '%Y' }} {{ site.company.name }}</p>
     </div>
   </div>
 </footer>

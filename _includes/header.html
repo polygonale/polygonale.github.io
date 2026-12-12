@@ -1,13 +1,14 @@
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="wordmark" href="{{ '/' | relative_url }}">
-      <span class="wordmark-mark" aria-hidden="true"></span>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="mark" href="{{ '/' | relative_url }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><polygon class="hex" points="12,1.5 21.5,7 21.5,17 12,22.5 2.5,17 2.5,7"/><polygon points="12,6.5 17.2,15.5 6.8,15.5" fill="#e94582"/></svg>
       Polygonale
     </a>
-    <nav class="site-nav" aria-label="Primary">
-      <a href="{{ '/' | relative_url }}">Home</a>
-      <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
-      <a href="{{ '/terms/' | relative_url }}">Terms</a>
+    <nav aria-label="Primary">
+      <a href="{{ '/#evolufit' | relative_url }}">EvoluFit</a>
+      <a href="{{ '/#about' | relative_url }}">About</a>
+      <a href="{{ '/privacy/' | relative_url }}"{% if page.url == '/privacy/' %} aria-current="page"{% endif %}>Privacy</a>
+      <a href="{{ '/terms/' | relative_url }}"{% if page.url == '/terms/' %} aria-current="page"{% endif %}>Terms</a>
     </nav>
   </div>
 </header>

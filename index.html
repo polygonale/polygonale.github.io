@@ -1,86 +1,142 @@
 ---
 layout: default
-title: Home
+title: Local-first apps, thoughtfully made
 description: Polygonale builds well-designed, local-first apps across several fields.
 ---
 
-<section class="hero">
-  <div class="hero-bg" aria-hidden="true"></div>
-  <div class="container hero-grid">
-    <div class="hero-copy">
-      <p class="hero-eyebrow">Polygonale Inc. · Montréal</p>
-      <h1>Local-first apps, thoughtfully made.</h1>
-      <p class="hero-lead">
-        We build well-designed software for everyday life — tools we wanted but could not find,
-        made available for everyone.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-accent" href="#companies">Our companies</a>
-        <a class="btn btn-ghost" href="#contact">Contact</a>
+<section class="hero wrap">
+  <p class="kicker">Polygonale Inc. · Montréal</p>
+  <h1>Local-first apps, <em>thoughtfully</em> made.</h1>
+  <p class="lead">
+    We build well-designed software for everyday life — tools we wanted but could not find,
+    made available for everyone.
+  </p>
+  <p class="actions">
+    <a class="btn" href="#evolufit">Meet EvoluFit</a>
+    <a class="more" href="#local-first">Why local-first</a>
+  </p>
+</section>
+
+<section class="app" id="evolufit">
+  <span class="anchor" id="companies"></span>
+  <div class="wrap app-grid">
+    <div class="app-intro">
+      <p class="kicker">Health &amp; fitness</p>
+      <div class="app-title">
+        <img src="{{ '/assets/images/evolufit-icon-168.png' | relative_url }}" alt="" width="56" height="56">
+        <h2>EvoluFit</h2>
       </div>
+      <p class="app-lead">
+        Track workouts, habits, and nutrition in one place. EvoluFit helps you build
+        consistency and see progress over time.
+      </p>
+      <p class="status">Coming soon · Android first</p>
     </div>
-    <div class="hero-panel" aria-hidden="true">
-      <div class="hero-panel-block hero-panel-block--blue"></div>
-      <div class="hero-panel-block hero-panel-block--pink"></div>
-      <div class="hero-panel-block hero-panel-block--black"></div>
+
+    <div class="app-visual">
+      <div class="app-shots">
+        <figure class="phone">
+          <img src="{{ '/assets/images/evolufit-cardio-run.jpg' | relative_url }}" alt="EvoluFit recording an outdoor run, with the route on a map, time, distance and pace (sample data)" width="585" height="1300" loading="lazy" decoding="async">
+        </figure>
+        <figure class="phone">
+          <img src="{{ '/assets/images/evolufit-home.jpg' | relative_url }}" alt="EvoluFit home screen with calendar grids for workouts, food and habits (sample data)" width="585" height="1300" loading="lazy" decoding="async">
+        </figure>
+      </div>
+      <p class="shots-note">
+        Screens show sample data. Map ©
+        <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer">OpenStreetMap contributors</a>.
+      </p>
     </div>
+
+    <ol class="features">
+      <li>
+        <span class="n" aria-hidden="true">01</span>
+        <div>
+          <h3>Workout</h3>
+          <p>Log your workouts and see your progress over time.</p>
+        </div>
+      </li>
+      <li>
+        <span class="n" aria-hidden="true">02</span>
+        <div>
+          <h3>Food <span class="tag">AI with Pro</span></h3>
+          <p>Log meals, save favourites and scan barcodes. EvoluFit AI can estimate a meal from a photo or a description.</p>
+        </div>
+      </li>
+      <li>
+        <span class="n" aria-hidden="true">03</span>
+        <div>
+          <h3>Habits</h3>
+          <p>Keep track of the habits you want to build.</p>
+        </div>
+      </li>
+      <li>
+        <span class="n" aria-hidden="true">04</span>
+        <div>
+          <h3>Progress</h3>
+          <p>Follow your weight, measurements and progress photos.</p>
+        </div>
+      </li>
+      <li>
+        <span class="n" aria-hidden="true">05</span>
+        <div>
+          <h3>Cardio</h3>
+          <p>Record outdoor runs, walks, rides and hikes with GPS: distance, pace and your route on a map.</p>
+        </div>
+      </li>
+      <li>
+        <span class="n" aria-hidden="true">06</span>
+        <div>
+          <h3>Pebble watch</h3>
+          <p>See your workouts, habits, meals and cardio on a Pebble watch, and control your music from it.</p>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 
-<section class="section section--light">
-  <div class="container">
-    <div class="section-header">
-      <p class="section-label">About</p>
-      <h2>Software built for real use.</h2>
-    </div>
-    <p class="about-copy">
-      Polygonale Inc. is a Quebec-based company that publishes local-first mobile apps across
-      several fields. We focus on clean design, privacy, and software that works reliably
-      whether you are online or off.
+<section class="local" id="local-first">
+  <div class="wrap">
+    <p class="kicker">Local-first</p>
+    <h2>Your data stays on your device.</h2>
+    <p class="intro">We do not store your health or fitness data on our servers.</p>
+    <dl class="principles">
+      <div>
+        <dt>On your device</dt>
+        <dd>Workouts, meals, habits, measurements and photos are stored on your device, not on our servers.</dd>
+      </div>
+      <div>
+        <dt>No account</dt>
+        <dd>There is no Polygonale account and no cloud sync to us.</dd>
+      </div>
+      <div>
+        <dt>No tracking</dt>
+        <dd>No usage analytics or behavioural tracking sent to Polygonale.</dd>
+      </div>
+      <div>
+        <dt>Works offline</dt>
+        <dd>Core features work without a connection.</dd>
+      </div>
+    </dl>
+    <p class="note">
+      One exception, only when you ask: EvoluFit AI sends the meal you choose to analyze through
+      our server to OpenAI. The <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>
+      explains exactly what happens.
     </p>
   </div>
 </section>
 
-<section class="section section--dark" id="companies">
-  <div class="container">
-    <div class="section-header section-header--light">
-      <p class="section-label section-label--accent">Portfolio</p>
-      <h2>Our companies</h2>
-      <p>Brands and products under the Polygonale umbrella.</p>
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <p class="kicker">About</p>
+      <h2>Software built for real use.</h2>
+      <p>
+        Polygonale Inc. is a Quebec-based company that publishes local-first mobile apps across
+        several fields. We focus on clean design, privacy, and software that works reliably
+        whether you are online or off.
+      </p>
     </div>
-
-    <div class="company-grid">
-      <article class="company-card is-featured">
-        <div class="company-card-accent"></div>
-        <div class="company-card-head">
-          <img
-            class="company-icon"
-            src="{{ '/assets/images/evolufit-icon.png' | relative_url }}"
-            alt="EvoluFit app icon"
-            width="56"
-            height="56"
-          >
-          <div>
-            <h3>EvoluFit</h3>
-            <p class="company-tag">Health &amp; fitness</p>
-          </div>
-        </div>
-        <p class="company-description">
-          Track workouts, habits, and nutrition in one place. EvoluFit helps you build
-          consistency and see progress over time.
-        </p>
-        <p class="company-status">Coming soon</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section section--blue" id="contact">
-  <div class="container contact-layout">
     {% include contact.html %}
-    <div class="contact-aside" aria-hidden="true">
-      <div class="contact-aside-line"></div>
-      <div class="contact-aside-dot"></div>
-    </div>
   </div>
 </section>

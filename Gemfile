@@ -4,4 +4,7 @@ source "https://rubygems.org"
 # GitHub Pages builds the site on its own servers — this Gemfile is for local dev only.
 gem "jekyll", "~> 4.3"
 gem "jekyll-seo-tag"
+gem "jekyll-sitemap"
 gem "webrick", "~> 1.8"
+# Needed by Jekyll's Liquid on Ruby 3.4 and newer.
+gem "bigdecimal"

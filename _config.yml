@@ -2,7 +2,7 @@ title: Polygonale Inc.
 description: Well-designed, local-first apps for everyday life.
 url: https://polygonale.com
 baseurl: ""
-lang: en
+lang: en-CA
 
 company:
   name: Polygonale Inc.
@@ -18,3 +18,4 @@ exclude:
 
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
