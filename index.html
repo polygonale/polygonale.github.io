@@ -36,10 +36,16 @@ description: Polygonale builds well-designed, local-first apps across several fi
     <div class="app-visual">
       <div class="app-shots">
         <figure class="phone">
-          <img src="{{ '/assets/images/evolufit-workout.jpg' | relative_url }}" alt="EvoluFit Workout screen with a chart of sessions per week and a list of routines (sample data)" width="585" height="1300" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" srcset="{{ '/assets/images/evolufit-workout.webp' | relative_url }}">
+            <img src="{{ '/assets/images/evolufit-workout.jpg' | relative_url }}" alt="EvoluFit Workout screen with a chart of sessions per week and a list of routines (sample data)" width="585" height="1300" loading="lazy" decoding="async">
+          </picture>
         </figure>
         <figure class="phone">
-          <img src="{{ '/assets/images/evolufit-home.jpg' | relative_url }}" alt="EvoluFit home screen with calendar grids for workouts, food and habits (sample data)" width="585" height="1300" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" srcset="{{ '/assets/images/evolufit-home.webp' | relative_url }}">
+            <img src="{{ '/assets/images/evolufit-home.jpg' | relative_url }}" alt="EvoluFit home screen with calendar grids for workouts, food and habits (sample data)" width="585" height="1300" loading="lazy" decoding="async">
+          </picture>
         </figure>
       </div>
       <p class="shots-note">Screens show sample data.</p>
@@ -89,6 +95,56 @@ description: Polygonale builds well-designed, local-first apps across several fi
         </div>
       </li>
     </ol>
+
+    <div class="screens">
+      <ul class="more-shots" tabindex="0" aria-label="More EvoluFit screens">
+        <li>
+          <figure class="shot">
+            <div class="phone">
+              <picture>
+                <source type="image/webp" srcset="{{ '/assets/images/evolufit-bench-press.webp' | relative_url }}">
+                <img src="{{ '/assets/images/evolufit-bench-press.jpg' | relative_url }}" alt="EvoluFit exercise screen for Bench Press with a chart of the estimated one-rep max, past sessions and a set being logged (sample data)" width="585" height="1300" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>Exercise</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="shot">
+            <div class="phone">
+              <picture>
+                <source type="image/webp" srcset="{{ '/assets/images/evolufit-food.webp' | relative_url }}">
+                <img src="{{ '/assets/images/evolufit-food.jpg' | relative_url }}" alt="EvoluFit Food screen with the day's calories, a breakdown of protein, carbs and fat, and the last meals (sample data)" width="585" height="1300" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>Food</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="shot">
+            <div class="phone">
+              <picture>
+                <source type="image/webp" srcset="{{ '/assets/images/evolufit-habits.webp' | relative_url }}">
+                <img src="{{ '/assets/images/evolufit-habits.jpg' | relative_url }}" alt="EvoluFit Habits screen with a calendar grid and a list of habits with their progress (sample data)" width="585" height="1300" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>Habits</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="shot">
+            <div class="phone">
+              <picture>
+                <source type="image/webp" srcset="{{ '/assets/images/evolufit-body-weight.webp' | relative_url }}">
+                <img src="{{ '/assets/images/evolufit-body-weight.jpg' | relative_url }}" alt="EvoluFit Body weight screen with a six-month chart and a list of measurements (sample data)" width="585" height="1300" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>Body weight</figcaption>
+          </figure>
+        </li>
+      </ul>
+      <p class="shots-note">Screens show sample data.</p>
+    </div>
   </div>
 </section>
 
